@@ -28,7 +28,7 @@ const experiences = ref([
     id: 2,
     role: 'Backend Developer Intern',
     company: 'FexiSAF Edusoft Limited',
-    dates: 'May 2026 - Present',
+    dates: 'May 2026 - August 2026',
     description: 'Developing secure backend applications.',
     category: 'Backend',
     icon: 'fa-code',
@@ -122,6 +122,13 @@ const filteredJobs = computed(() => {
               Download Resume
             </a>
           </p>
+
+          <hr />
+          <p>Personal website:
+            <a href="https://beela303.vercel.app/" target="_blank" rel="noopener noreferrer" class="answer">
+              https://beela303.vercel.app/
+            </a>
+          </p>
         </div>
       </div>
 
@@ -137,6 +144,15 @@ const filteredJobs = computed(() => {
       <hr>
 
       <div id="tech-stack">
+        <h3>LANGUAGES</h3>
+        <div class="stack">
+          <ul>
+            <li><i class="devicon-python-plain colored"></i>Python</li>
+            <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
+            <li><i class="devicon-java-plain colored"></i>Java</li>
+          </ul>
+        </div>
+
         <h3>FRONTEND</h3>
         <div class="stack">
           <ul>

@@ -125,7 +125,7 @@ const filteredJobs = computed(() => {
         <div class="right">
           <p>Name: <span class="answer">Nabila Abubakar</span></p>
           <p>Work: <span class="answer">Software Engineer</span></p>
-          <p>Skills: <span class="answer">Web, App Development</span></p>
+          <p>Skills: <span class="answer">Web & App Development</span></p>
           <p>Resume:
             <a href="Software Developer - Nabila Abubakar.pdf" download="Software Developer - Nabila Abubakar.pdf"
               class="answer">

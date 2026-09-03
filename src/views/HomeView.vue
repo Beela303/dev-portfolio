@@ -1775,7 +1775,7 @@ const filteredJobs = computed(() => {
       overflow-x: scroll;
 
       button:first-child {
-        margin-left: 75px;
+        margin-left: 120px;
       }
     }
   }

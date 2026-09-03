@@ -34,9 +34,19 @@ const experiences = ref([
     icon: 'fa-code',
     tags: ['Java', 'Backend']
   },
+  {
+    id: 3,
+    role: 'Python Programming Intern',
+    company: 'FexiSAF Edusoft Limited',
+    dates: 'Sept. 2026 - Present',
+    description: 'Developing scalable, secure and robust applications.',
+    category: 'Python Programming',
+    icon: 'fa-code',
+    tags: ['Python', 'API']
+  },
 ]);
 
-const categories = ['All', 'Frontend', 'Backend'];
+const categories = ['All', 'Frontend', 'Backend', 'Python Programming'];
 const selectedCategory = ref('All');
 
 const filteredJobs = computed(() => {
@@ -114,8 +124,8 @@ const filteredJobs = computed(() => {
 
         <div class="right">
           <p>Name: <span class="answer">Nabila Abubakar</span></p>
-          <p>Work: <span class="answer">Software Developer</span></p>
-          <p>Skills: <span class="answer">Web & App Development</span></p>
+          <p>Work: <span class="answer">Software Engineer</span></p>
+          <p>Skills: <span class="answer">Web, App Development</span></p>
           <p>Resume:
             <a href="Software Developer - Nabila Abubakar.pdf" download="Software Developer - Nabila Abubakar.pdf"
               class="answer">
@@ -126,7 +136,7 @@ const filteredJobs = computed(() => {
           <hr />
           <p>Personal website:
             <a href="https://beela303.vercel.app/" target="_blank" rel="noopener noreferrer" class="answer">
-              https://beela303.vercel.app/
+              beela303.vercel.app/
             </a>
           </p>
         </div>

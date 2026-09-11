@@ -713,24 +713,22 @@ const filteredJobs = computed(() => {
           </li>
 
           <li>
-            <a href="https://instagram.com/beela303" target="_blank" rel="noopener noreferrer">
-              <i class="fa-brands fa-instagram"></i>
+            <a href="https://github.com/beela303/" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i>
             </a>
           </li>
 
-          <li>
+          <!--<li>
             <a href="https://x.com/beela303" target="_blank" rel="noopener noreferrer">
               <i class="fa-brands fa-twitter"></i>
-              <!--<p>X/Twitter</p>-->
             </a>
           </li>
 
           <li>
             <a href="https://beela303.blogspot.com" target="_blank" rel="noopener noreferrer">
               <i class="fas fa-blog"></i>
-              <!--<p>Blog</p>-->
             </a>
-          </li>
+          </li> -->
 
           <li>
             <a href="https://beela303.hashnode.dev" target="_blank" rel="noopener noreferrer">
@@ -739,17 +737,15 @@ const filteredJobs = computed(() => {
             </a>
           </li>
 
-          <li>
+          <!--<li>
             <a href="https://youtube.com/@beela303" target="_blank" rel="noopener noreferrer">
               <i class="fa-brands fa-youtube"></i>
-              <!--<p>YouTube</p>-->
             </a>
-          </li>
+          </li> -->
 
           <li>
             <a href="https://linkedin.com/in/nabilaabubakar" target="_blank" rel="noopener noreferrer">
               <i class="fa-brands fa-linkedin-in"></i>
-              <!--<p>Linkedin</p>-->
             </a>
           </li>
         </ul>

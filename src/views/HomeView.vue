@@ -36,9 +36,9 @@ const experiences = ref([
   },
   {
     id: 3,
-    role: 'Python Programming Intern',
+    role: 'AI Native Python Programming Intern',
     company: 'FexiSAF Edusoft Limited',
-    dates: 'Sept. 2026 - Present',
+    dates: 'Sept. 2026 - Dec. 2026',
     description: 'Developing scalable, secure and robust applications.',
     category: 'Python Programming',
     icon: 'fa-code',

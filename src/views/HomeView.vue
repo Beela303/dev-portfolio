@@ -744,7 +744,7 @@ const filteredJobs = computed(() => {
           </li> -->
 
           <li>
-            <a href="https://linkedin.com/in/nabilaabubakar" target="_blank" rel="noopener noreferrer">
+            <a href="https://linkedin.com/in/beela303" target="_blank" rel="noopener noreferrer">
               <i class="fa-brands fa-linkedin-in"></i>
             </a>
           </li>

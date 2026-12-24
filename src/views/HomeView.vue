@@ -11,6 +11,8 @@ const socialsSection = ref(false)
 const frontendSection = ref(false)
 const backendSection = ref(false)
 const fullstackSection = ref(false)
+const pythonSection = ref(false)
+const softwareengSection = ref(false)
 
 
 const experiences = ref([
@@ -19,7 +21,7 @@ const experiences = ref([
     role: 'Frontend Developer Intern',
     company: 'FexiSAF Edusoft Limited',
     dates: 'January 2026 - April 2026',
-    description: 'Developing scalable web applications using React.',
+    description: 'Developed scalable web applications using React.',
     category: 'Frontend',
     icon: 'fa-code',
     tags: ['React', 'JavaScript', 'HTML/CSS']
@@ -29,7 +31,7 @@ const experiences = ref([
     role: 'Backend Developer Intern',
     company: 'FexiSAF Edusoft Limited',
     dates: 'May 2026 - August 2026',
-    description: 'Developing secure backend applications.',
+    description: 'Developed secure backend applications.',
     category: 'Backend',
     icon: 'fa-code',
     tags: ['Java', 'Backend']
@@ -39,7 +41,7 @@ const experiences = ref([
     role: 'AI Native Python Programming Intern',
     company: 'FexiSAF Edusoft Limited',
     dates: 'Sept. 2026 - Dec. 2026',
-    description: 'Developing scalable, secure and robust applications.',
+    description: 'Developed scalable, secure and robust applications.',
     category: 'Python Programming',
     icon: 'fa-code',
     tags: ['Python', 'API']
@@ -125,7 +127,7 @@ const filteredJobs = computed(() => {
         <div class="right">
           <p>Name: <span class="answer">Nabila Abubakar</span></p>
           <p>Work: <span class="answer">Software Engineer</span></p>
-          <p>Skills: <span class="answer">Web, App & Python development</span></p>
+          <p>Skills: <span class="answer">Web, App, Full-stack & Python development</span></p>
           <p>Resume:
             <a href="Software Engineer - Nabila Abubakar.pdf" download="Software Developer - Nabila Abubakar.pdf"
               class="answer">
@@ -159,7 +161,9 @@ const filteredJobs = computed(() => {
           <ul>
             <li><i class="devicon-python-plain colored"></i>Python</li>
             <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
+            <li><i class="devicon-typescript-plain colored"></i>TypeScript</li>
             <li><i class="devicon-java-plain colored"></i>Java</li>
+            <li><i class="devicon-sql-plain colored"></i>SQL</li>
           </ul>
         </div>
 
@@ -184,20 +188,56 @@ const filteredJobs = computed(() => {
         <div class="stack">
           <ul>
             <li><i class="devicon-django-plain"></i>Django</li>
+            <li><i class="devicon-djangoorm-plain"></i>Django ORM</li>
             <li><i class="devicon-djangorest-plain"></i>DRF</li>
+            <li><i class="devicon-fastapi-plain"></i>FastAPI</li>
             <li><i class="devicon-graphql-plain colored"></i>GraphQL</li>
             <li><i class="devicon-postgresql-plain colored"></i>PostgreSQL</li>
+            <li><i class="devicon-sqlalchemy-plain colored"></i>SQLalchemy</li>
+            <li><i class="devicon-sqlalchemyorm-plain colored"></i>SQLalchemy ORM</li>
+            <li><i class="devicon-pydantic-plain colored"></i>Pydantic</li>
+            <li><i class="devicon-alembic-plain colored"></i>Alembic</li>
             <!--<li><i class="devicon-mysql-plain colored"></i>MySQL</li>-->
           </ul>
         </div>
+
+        <!---<h3>DATABASE & DATA</h3>
+        <div class="stack">
+          <ul>
+            <li><i class="devicon-postgresql-plain colored"></i>PostgreSQL</li>
+            <li><i class="devicon-graphql-plain colored"></i>GraphQL</li>
+            <li><i class="devicon-pandas-plain colored"></i>Pandas</li>
+            <li><i class="devicon-numpy-plain colored"></i>Numpy</li>
+          </ul>
+        </div>-->
 
         <h3>APP DEVELOPMENT</h3>
         <div class="stack">
           <ul>
             <li><i class="devicon-electron-original colored"></i>Electron</li>
             <li><i class="devicon-ionic-original colored"></i>Ionic</li>
+            <!--<li><i class="devicon-capacitor-original colored"></i>Capacitor</li>-->
           </ul>
         </div>
+
+        <!--<h3>DATA ANALYSIS & PROCESSING</h3>
+        <div class="stack">
+          <ul>
+            <li><i class="devicon-python-original colored"></i>Python</li>
+            <li><i class="devicon-pandas-original colored"></i>Pandas</li>
+            <li><i class="devicon-numpy-original colored"></i>NumPy</li>
+          </ul>
+        </div>
+
+        <h3>TESTING AND QUALITY ASSURANCE</h3>
+        <div class="stack">
+          <ul>
+            <li><i class="devicon-pytest-original colored"></i>Pytest</li>
+            <li><i class="devicon-httpx-original colored"></i>Httpx</li>
+            <li><i class="devicon-coverage-original colored"></i>Coverage.py</li>
+            <li><i class="devicon-github-original colored"></i>GitHub Actions</li>
+          </ul>
+        </div>-->
 
         <h3>DEVOPS & INFRASTRUCTURE</h3>
         <div class="stack">
@@ -213,10 +253,12 @@ const filteredJobs = computed(() => {
         <h3>TOOLS & UTILITIES</h3>
         <div class="stack">
           <ul>
+            <li><i class="devicon-git-plain colored"></i>Git</li>
             <li><i class="devicon-github-plain colored"></i>GitHub</li>
+            <li><i class="devicon-vscode-plain colored"></i>VS Code</li>
             <li><i class="devicon-npm-original-wordmark colored"></i>NPM</li>
             <li><i class="devicon-postman-plain colored"></i>Postman</li>
-            <li><i class="devicon-vscode-plain colored"></i>VS Code</li>
+            <li><i class="devicon-pgadmin-plain colored"></i>PgAdmin</li>
             <!--<li><i class="devicon-babel-plain colored"></i>Babel</li>-->
           </ul>
         </div>
@@ -293,15 +335,17 @@ const filteredJobs = computed(() => {
       <hr>
 
       <div id="projects-tab">
-        <button class="project-tab" :disabled="frontendSection" @click="frontendSection = true">Frontend</button>
-        <button class="project-tab" :disabled="backendSection" @click="backendSection = true">Backend</button>
-        <button class="project-tab" :disabled="fullstackSection" @click="fullstackSection = true">Full Stack</button>
+        <button class="project-tab" :disabled="softwareengSection" @click="softwareengSection = true">Software Engineering</button>
+        <button class="project-tab" :disabled="fullstackSection" @click="fullstackSection = true">Full-Stack Development</button>
+        <button class="project-tab" :disabled="pythonSection" @click="pythonSection = true">Python Development</button>
+        <button class="project-tab" :disabled="frontendSection" @click="frontendSection = true">Frontend Development</button>
+        <button class="project-tab" :disabled="backendSection" @click="backendSection = true">Backend Development</button>
       </div>
     </section>
 
     <section class="section" v-if="frontendSection">
       <div class="top">
-        <h1>FRONTEND</h1>
+        <h1>FRONTEND DEV.</h1>
         <span class="material-icons" :disabled="frontendSection" @click="frontendSection = false">close</span>
       </div>
 
@@ -315,19 +359,23 @@ const filteredJobs = computed(() => {
 
           <div class="right">
             <h2>Smart Results Viewer</h2>
-            <p class="desc">Final project for my frontend internship.
-              It's functionality includes search results by name, course or index number,
+            <p class="desc">A website helping both students and teachers view results.
+              <br />It's functionality includes search results by name, course or index number,
               downloadable summary, performance graphs and more.
-              The JSON file is hosted on <a href="https://smart-results-viewer.onrender.com/students/" target="_blank"
+              The backend is hosted on <a href="https://smart-results-viewer.onrender.com/students/" target="_blank"
                 rel="noopener noreferrer">
                 Render</a> and the frontend on <a href="https://smart-results-viewer-nabila.netlify.app/"
                 target="_blank" rel="noopener noreferrer">Netlify</a>.
             </p>
-            <div class="languages">
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              React.js, TailwindCSS, Json
+            </p>
+            <!--<div class="languages">
               <i class="devicon-react-plain colored"></i>
               <i class="devicon-tailwindcss-plain colored"></i>
               <i class="devicon-json-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://smart-results-viewer-nabila.netlify.app/" target="_blank"
@@ -348,13 +396,21 @@ const filteredJobs = computed(() => {
             <h2>
               Inventory Dashboard
             </h2>
-            <p class="desc">An Inventory Dashboard which features products, categories, stocks,
-              stock management, sales, low stock and their equivalent add pages and information pages.
+            <p class="desc">This is an inventory dashboard with an accounts, inventory 
+              and sales app.
+              <br />
+              It features products, categories, stocks, stock management, 
+              sales and low stock with appropriate permissions.
             </p>
-            <div class="languages">
-              <i class="devicon-react-plain colored"></i>
-              <i class="devicon-tailwindcss-plain colored"></i>
-            </div>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              React.js, TailwindCSS, JavaScript, Python, Django, Django Rest Framework, PostgreSQL
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-django-plain"></i>
+              <i class="devicon-djangorest-plain"></i>
+              <i class="devicon-postgresql-plain colored"></i>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://github.com/Beela303/inventory-dashboard/" target="_blank"
@@ -370,15 +426,18 @@ const filteredJobs = computed(() => {
 
           <div class="right">
             <h2>Space Tourism Website (Frontend Challenge)</h2>
-            <p class="desc">This is a challenge by <a href="http://frontendmentor.io" target="_blank"
-                rel="noopener noreferrer">Frontend Mentor</a>. It features the HomePage, Destination, Crew, Technology
-              and
-              several other
-              nested pages.</p>
-            <div class="languages">
+            <p class="desc">A challenge accepted from <a href="http://frontendmentor.io" target="_blank"
+                rel="noopener noreferrer">Frontend Mentor</a> on turning a figma file to a responsive website.<br/> It features the HomePage, 
+                Destination, Crew, Technology and several other nested pages.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Vue.js, SASS
+            </p>
+            <!--<div class="languages">
               <i class="devicon-vuejs-plain colored"></i>
               <i class="devicon-sass-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://space-tourism-flax-gamma.vercel.app/" target="_blank"
@@ -397,13 +456,17 @@ const filteredJobs = computed(() => {
 
           <div class="right">
             <h2>Art Sphere (Artist's Portfolio)</h2>
-            <p class="desc">Portfolio site for an artist which showcases the artist's skills and talents. It includes
-              the
-              home, about, gallery and contact pages.</p>
-            <div class="languages">
+            <p class="desc">Portfolio site for an artist which showcases the artist's 
+              skills and work. <br />It includes the home, about, gallery and contact pages.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Vue.js, SASS
+            </p>
+            <!--<div class="languages">
               <i class="devicon-vuejs-plain colored"></i>
               <i class="devicon-sass-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://art-sphere-vue.vercel.app" target="_blank" rel="noopener noreferrer">Live
@@ -420,14 +483,18 @@ const filteredJobs = computed(() => {
           </div>
 
           <div class="right">
-            <h2>Queen Beela v2 (Personal Website)</h2>
-            <p class="desc">This is my personal website which has pages for my blog, homepage, podcast, portfolio,
-              gallery and
-              socials.</p>
-            <div class="languages">
+            <h2>Queen Beela v2</h2>
+            <p class="desc">A personal website which has pages for my blog, 
+              homepage, podcast, portfolio, gallery and socials.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Vue.js, SASS
+            </p>
+            <!--<div class="languages">
               <i class="devicon-vuejs-plain colored"></i>
               <i class="devicon-sass-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://beela303.vercel.app/" target="_blank" rel="noopener noreferrer">Live
@@ -445,13 +512,18 @@ const filteredJobs = computed(() => {
 
           <div class="right">
             <h2>Movies DataBase</h2>
-            <p class="desc">This is a website that uses the OMDB API to fetch movies and display it on the screen when a
-              movie
-              is searched.</p>
-            <div class="languages">
+            <p class="desc">A movies database for movie lovers to find out more about
+               their favorite shows. It uses the OMDB API to fetch information about movies 
+               and series.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Vue.js, SASS
+            </p>
+            <!--<div class="languages">
               <i class="devicon-vuejs-plain colored"></i>
               <i class="devicon-sass-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://movies-db-beta-nine.vercel.app/" target="_blank" rel="noopener noreferrer">Live
@@ -469,13 +541,19 @@ const filteredJobs = computed(() => {
 
           <div class="right">
             <h2>Blog Website</h2>
-            <p class="desc">A blog website for a content creator with a light & dark theme, home page and blog page.</p>
-            <div class="languages">
+            <p class="desc">A blog website for a content creator with a light & dark theme, 
+              home page and blog page.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              HTML, CSS, JavaScript, jQuery
+            </p>
+            <!--<div class="languages">
               <i class="devicon-html5-plain colored"></i>
               <i class="devicon-css3-plain colored"></i>
               <i class="devicon-javascript-plain colored"></i>
               <i class="devicon-jquery-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://beela303.github.io/blog-website" target="_blank" rel="noopener noreferrer">Live
@@ -493,15 +571,19 @@ const filteredJobs = computed(() => {
 
           <div class="right">
             <h2>E-commerce Website</h2>
-            <p class="desc">This is an e-commerce website showcasing the home page, products, account, about, contact
-              and cart
-              pages.</p>
-            <div class="languages">
+            <p class="desc">This is an e-commerce website showcasing the home page, 
+              products, account, about, contact and cart pages.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              HTML, CSS, JavaScript, jQuery
+            </p>
+            <!--<div class="languages">
               <i class="devicon-html5-plain colored"></i>
               <i class="devicon-css3-plain colored"></i>
               <i class="devicon-javascript-plain colored"></i>
               <i class="devicon-jquery-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://beela303.github.io/e-commerce-website" target="_blank"
@@ -519,16 +601,20 @@ const filteredJobs = computed(() => {
           </div>
 
           <div class="right">
-            <h2>Queen Beela v1 (Personal Website)</h2>
-            <p class="desc">This was my personal website which has pages for my blog, homepage, podcast, portfolio,
-              gallery and
-              socials.</p>
-            <div class="languages">
+            <h2>Queen Beela v1</h2>
+            <p class="desc">A personal website which has pages for my blog, 
+              homepage, podcast, portfolio, gallery and socials.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              HTML, CSS, JavaScript, jQuery
+            </p>
+            <!--<div class="languages">
               <i class="devicon-html5-plain colored"></i>
               <i class="devicon-css3-plain colored"></i>
               <i class="devicon-javascript-plain colored"></i>
               <i class="devicon-jquery-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://beela303.github.io/QueenBeela" target="_blank" rel="noopener noreferrer">Live
@@ -546,13 +632,19 @@ const filteredJobs = computed(() => {
 
           <div class="right">
             <h2>Company Website</h2>
-            <p class="desc">A single page website for a company using HTML, CSS and JavaScript.</p>
-            <div class="languages">
+            <p class="desc">A single page website for a company using
+               HTML, CSS and JavaScript.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              HTML, CSS, JavaScript, jQuery
+            </p>
+            <!--<div class="languages">
               <i class="devicon-html5-plain colored"></i>
               <i class="devicon-css3-plain colored"></i>
               <i class="devicon-javascript-plain colored"></i>
               <i class="devicon-jquery-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://beela303.github.io/Company-website/" target="_blank"
@@ -568,7 +660,7 @@ const filteredJobs = computed(() => {
 
     <section class="section" v-if="backendSection">
       <div class="top">
-        <h1>BACKEND</h1>
+        <h1>BACKEND DEV.</h1>
         <span class="material-icons" :disabled="backendSection" @click="backendSection = false">close</span>
       </div>
 
@@ -584,15 +676,21 @@ const filteredJobs = computed(() => {
             <h2>
               Inventory Dashboard
             </h2>
-            <p class="desc">This is an inventory dashboard with an accounts, inventory and sales app.
-              it features products, categories, stocks, stock management, sales and low stock with appropriate
-              permissions.
+            <p class="desc">This is an inventory dashboard with an accounts, inventory 
+              and sales app.
+              <br />
+              It features products, categories, stocks, stock management, 
+              sales and low stock with appropriate permissions.
             </p>
-            <div class="languages">
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              React.js, TailwindCSS, JavaScript, Python, Django, Django Rest Framework, PostgreSQL
+            </p>
+            <!--<div class="languages">
               <i class="devicon-django-plain"></i>
               <i class="devicon-djangorest-plain"></i>
               <i class="devicon-postgresql-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://github.com/Beela303/inventory-dashboard/" target="_blank"
@@ -600,12 +698,206 @@ const filteredJobs = computed(() => {
             </div>
           </div>
         </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_sfa.jpg" alt="School Feedback Analyser">
+          </div>
+
+          <div class="right">
+            <h2>
+              School Feedback Analyser
+            </h2>
+            <p class="desc">A Python project that imports school survey comments, normalizes text, 
+            identifies recurring topics with transparent keyword rules, exposes results through a 
+            FastAPI API, creates a PNG chart, and tests the behaviour with pytest.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, Algorithms, Pandas, FastAPI
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-algorithms-plain colored"></i>
+              <i class="devicon-pandas-plain"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div> -->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/school-feedback-analyser/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_api.jpg" alt="TaskFlow API">
+          </div>
+
+          <div class="right">
+            <h2>
+              TaskFlow API
+            </h2>
+            <p class="desc">A typed REST API demonstrating RESTful endpoint design, 
+              request and response validation, 
+              dependency injection, HTTP status codes, JSON communication, 
+              structured errors, automated tests, and automatic API documentation.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, Algorithms, Pandas, FastAPI, Pydantic
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-algorithms-plain colored"></i>
+              <i class="devicon-pandas-plain"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div> -->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/taskflow_api_week_5/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_data.jpg" alt="Reading Room API">
+          </div>
+
+          <div class="right">
+            <h2>
+              Reading Room API
+            </h2>
+            <p class="desc">A modular, token-authenticated REST API which provides
+               CRUD operations for a user's personal book collection, 
+               filtering, pagination, relational persistence, automated tests, 
+               interactive API docs and a Postman collection.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, Pydantic, SQLAlchemy
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-algorithms-plain colored"></i>
+              <i class="devicon-pandas-plain"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div> -->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/reading_room_api_week_6/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_intapi.jpg" alt="IntAPI — Strategy, Integration Testing & Continuous Integration">
+          </div>
+
+          <div class="right">
+            <h2>
+              IntAPI — Strategy, Integration Testing & Continuous Integration
+            </h2>
+            <p class="desc">IntAPI is a small FastAPI task service designed 
+              as a practical testing project. It demonstrates the Strategy design
+               pattern, isolated unit tests, real database integration tests, 
+               HTTP/API tests, coverage measurement, and an automated GitHub 
+               Actions pipeline.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, FastAPI
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-algorithms-plain colored"></i>
+              <i class="devicon-pandas-plain"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div> -->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/intapi_week_10/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_ssa.jpg" alt="Secure Service Architecture">
+          </div>
+
+          <div class="right">
+            <h2>
+              Secure Service Architecture
+            </h2>
+            <p class="desc">A team-sized Python task API demonstrating separation of 
+              concerns, service/repository patterns, environment configuration, 
+              secret handling, validation, and least privilege.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, FastAPI, Pydantic, SQLAlchemy
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-fastapi-plain colored"></i>
+              <i class="devicon-pydantic-plain"></i>
+              <i class="devicon-sqlalchemy-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+              <i class="devicon-httpx-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/secure_service_architecture_week_11/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+       <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/pipeline_async.jpg" alt="Async Analytics Pipeline">
+          </div>
+
+          <div class="right">
+            <h2>
+              Async Analytics Pipeline
+            </h2>
+            <p class="desc">An Python project demonstrating an 
+              observable, asynchronous end-to-end data pipeline.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-httpx-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/async_analytics_pipeline_week_9/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
     <section class="section" v-if="fullstackSection">
       <div class="top">
-        <h1>FULL STACK</h1>
+        <h1>FULL-STACK DEV.</h1>
         <span class="material-icons" :disabled="fullstackSection" @click="fullstackSection = false">close</span>
       </div>
 
@@ -625,16 +917,513 @@ const filteredJobs = computed(() => {
               it features products, category, stocks, stock management, sales and low stock with related
               permissions.
             </p>
-            <div class="languages">
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              React.js, TailwindCSS, JavaScript, Python, Django, Django Rest Framework, PostgreSQL
+            </p>
+            <!--<div class="languages">
               <i class="devicon-react-plain colored"></i>
               <i class="devicon-tailwindcss-plain colored"></i>
               <i class="devicon-django-plain"></i>
               <i class="devicon-djangorest-plain"></i>
               <i class="devicon-postgresql-plain colored"></i>
-            </div>
+            </div>-->
 
             <div class="live-code">
               <button><a href="https://github.com/Beela303/inventory-dashboard/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/srv-home-page-01.jpg" alt="Smart Results Viewer">
+          </div>
+
+          <div class="right">
+            <h2>Smart Results Viewer</h2>
+            <p class="desc">A website helping both students and teachers view results.
+              <br />It's functionality includes search results by name, course or index number,
+              downloadable summary, performance graphs and more.
+              The backend is hosted on <a href="https://smart-results-viewer.onrender.com/students/" target="_blank"
+                rel="noopener noreferrer">
+                Render</a> and the frontend on <a href="https://smart-results-viewer-nabila.netlify.app/"
+                target="_blank" rel="noopener noreferrer">Netlify</a>.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              React.js, TailwindCSS, Json
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-react-plain colored"></i>
+              <i class="devicon-tailwindcss-plain colored"></i>
+              <i class="devicon-json-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://smart-results-viewer-nabila.netlify.app/" target="_blank"
+                  rel="noopener noreferrer">Live
+                  Demo</a></button>
+              <button><a href="https://github.com/Beela303/Smart-Results-Viewer/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/Movies Database search page.png" alt="Movies Database Homepage">
+          </div>
+
+          <div class="right">
+            <h2>Movies DataBase</h2>
+            <p class="desc">A movies database for movie lovers to find out more about
+               their favorite shows. It uses the OMDB API to fetch information about movies 
+               and series.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Vue.js, SASS
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-vuejs-plain colored"></i>
+              <i class="devicon-sass-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://movies-db-beta-nine.vercel.app/" target="_blank" rel="noopener noreferrer">Live
+                  Demo</a></button>
+              <button><a href="https://github.com/Beela303/movies_db" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <!--
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/demo_task_manager.jpg" alt="Task Manager">
+          </div>
+
+          <div class="right">
+            <h2>
+              Task Manager
+            </h2>
+            <p class="desc">A simple command-line task management application built 
+              with Python showcasing functions, modules, object-oriented programming 
+              (OOP), type hints, exception handling, testing, and code quality tools.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+            </div>
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/task_manager/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+        -->
+
+      </div>
+
+    </section>
+
+    <section class="section" v-if="pythonSection">
+      <div class="top">
+        <h1>PYTHON DEV.</h1>
+        <span class="material-icons" :disabled="pythonSection" @click="pythonSection = false">close</span>
+      </div>
+
+      <hr>
+
+      <div class="projects">
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_sfa.jpg" alt="School Feedback Analyser">
+          </div>
+
+          <div class="right">
+            <h2>
+              School Feedback Analyser
+            </h2>
+            <p class="desc">A Python project that imports school survey comments, normalizes text, 
+            identifies recurring topics with transparent keyword rules, exposes results through a 
+            FastAPI API, creates a PNG chart, and tests the behaviour with pytest.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, Algorithms, Pandas, FastAPI
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-algorithms-plain colored"></i>
+              <i class="devicon-pandas-plain"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div> -->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/school-feedback-analyser/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/pipeline_retail.jpg" alt="Retail Sales Data Analysis — NumPy & pandas">
+          </div>
+
+          <div class="right">
+            <h2>
+              Retail Sales Data Analysis — NumPy & pandas
+            </h2>
+            <p class="desc">A project that turns deliberately messy retail CSV files into 
+              a validated analytical dataset, reproducible summaries, and auditable exports.
+            </p>
+            
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, NumPy, Pandas
+            </p>
+
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-numpy-plain colored"></i>
+              <i class="devicon-pandas-plain"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/retail_data_analysis_project_week_7/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_ssa.jpg" alt="Secure Service Architecture">
+          </div>
+
+          <div class="right">
+            <h2>
+              Secure Service Architecture
+            </h2>
+            <p class="desc">A team-sized Python task API demonstrating separation of 
+              concerns, service/repository patterns, environment configuration, 
+              secret handling, validation, and least privilege.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, FastAPI, Pydantic, SQLAlchemy
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-fastapi-plain colored"></i>
+              <i class="devicon-pydantic-plain"></i>
+              <i class="devicon-sqlalchemy-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+              <i class="devicon-httpx-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/secure_service_architecture_week_11/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/example_raap.jpg" alt="Responsible AI-Assisted Python Development">
+          </div>
+
+          <div class="right">
+            <h2>
+              Responsible AI-Assisted Python Development
+            </h2>
+            <p class="desc">A small, non-sensitive Python repository for learning to use AI as a 
+              supervised assistant, not an autonomous developer.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python
+            </p>
+            <!---<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/responsible_ai_assisted_python_week_12/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/pipeline_async.jpg" alt="Async Analytics Pipeline">
+          </div>
+
+          <div class="right">
+            <h2>
+              Async Analytics Pipeline
+            </h2>
+            <p class="desc">An Python project demonstrating an 
+              observable, asynchronous end-to-end data pipeline.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-httpx-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/async_analytics_pipeline_week_9/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_autoapi.jpg" alt="AutoAPI — Automation, External Services & Scheduled Work">
+          </div>
+
+          <div class="right">
+            <h2>
+              AutoAPI — Automation, External Services & Scheduled Work
+            </h2>
+            <p class="desc">It demonstrates safe repeatable automation, local 
+              file/report preparation, read-only external API synchronisation, 
+              environment-based configuration, idempotency, scheduling, retries, failure 
+              notification and an audit trail.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, FastAPI, Pydantic, SQLAlchemy
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-sqlalchemy-plain colored"></i>
+              <i class="devicon-pydantic-plain"></i>
+              <i class="devicon-httpx-plain colored"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/autoapi_week_8" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/demo_sql.jpg" alt="Relational Store: SQLite → SQLAlchemy">
+          </div>
+
+          <div class="right">
+            <h2>
+              Relational Store: SQLite → SQLAlchemy
+            </h2>
+            <p class="desc">A python project showcasing relational modelling 
+              and a maintainable persistence layer. It models a small bookstore, supports 
+              transactional order creation, demonstrates SQLAlchemy Core and ORM, 
+              and tests rollback behavior.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, SQLAlchemy, Alembic
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-sqlalchemy-plain colored"></i>
+              <i class="devicon-alembic-plain"></i>
+              <i class="devicon-ruff-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/sqlalchemy_relational_store_week_4" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" v-if="softwareengSection">
+      <div class="top">
+        <h1>SOFTWARE ENG.</h1>
+        <span class="material-icons" :disabled="softwareengSection" @click="softwareengSection = false">close</span>
+      </div>
+
+      <hr>
+
+      <div class="projects">
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_intapi.jpg" alt="IntAPI — Strategy, Integration Testing & Continuous Integration">
+          </div>
+
+          <div class="right">
+            <h2>
+              IntAPI — Strategy, Integration Testing & Continuous Integration
+            </h2>
+            <p class="desc">IntAPI is a small FastAPI task service designed 
+              as a practical testing project. It demonstrates the Strategy design
+               pattern, isolated unit tests, real database integration tests, 
+               HTTP/API tests, coverage measurement, and an automated GitHub 
+               Actions pipeline.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, FastAPI
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-algorithms-plain colored"></i>
+              <i class="devicon-pandas-plain"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div> -->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/intapi_week_10/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_ssa.jpg" alt="Secure Service Architecture">
+          </div>
+
+          <div class="right">
+            <h2>
+              Secure Service Architecture
+            </h2>
+            <p class="desc">A team-sized Python task API demonstrating separation of 
+              concerns, service/repository patterns, environment configuration, 
+              secret handling, validation, and least privilege.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, FastAPI, Pydantic, SQLAlchemy
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-fastapi-plain colored"></i>
+              <i class="devicon-pydantic-plain"></i>
+              <i class="devicon-sqlalchemy-plain"></i>
+              <i class="devicon-pytest-plain colored"></i>
+              <i class="devicon-httpx-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/secure_service_architecture_week_11/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/example_raap.jpg" alt="Responsible AI-Assisted Python Development">
+          </div>
+
+          <div class="right">
+            <h2>
+              Responsible AI-Assisted Python Development
+            </h2>
+            <p class="desc">A small, non-sensitive Python repository for learning to use AI as a 
+              supervised assistant, not an autonomous developer.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python
+            </p>
+            <!---<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/responsible_ai_assisted_python_week_12/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/pipeline_async.jpg" alt="Async Analytics Pipeline">
+          </div>
+
+          <div class="right">
+            <h2>
+              Async Analytics Pipeline
+            </h2>
+            <p class="desc">An Python project demonstrating an 
+              observable, asynchronous end-to-end data pipeline.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-httpx-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/async_analytics_pipeline_week_9/" target="_blank"
+                  rel="noopener noreferrer">GitHub</a></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <div class="left">
+            <img src="../assets/website assets/docs_autoapi.jpg" alt="AutoAPI — Automation, External Services & Scheduled Work">
+          </div>
+
+          <div class="right">
+            <h2>
+              AutoAPI — Automation, External Services & Scheduled Work
+            </h2>
+            <p class="desc">It demonstrates safe repeatable automation, local 
+              file/report preparation, read-only external API synchronisation, 
+              environment-based configuration, idempotency, scheduling, retries, failure 
+              notification and an audit trail.
+            </p>
+            <p class="tech">
+              <span class="tech-title">Stack:</span>
+              Python, FastAPI, Pydantic, SQLAlchemy
+            </p>
+            <!--<div class="languages">
+              <i class="devicon-python-plain colored"></i>
+              <i class="devicon-fastapi-plain"></i>
+              <i class="devicon-sqlalchemy-plain colored"></i>
+              <i class="devicon-pydantic-plain"></i>
+              <i class="devicon-httpx-plain colored"></i>
+              <i class="devicon-pytest-plain colored"></i>
+            </div>-->
+
+            <div class="live-code">
+              <button><a href="https://github.com/Beela303/python-programming-internship---t3/main/autoapi_week_8" target="_blank"
                   rel="noopener noreferrer">GitHub</a></button>
             </div>
           </div>
@@ -1262,8 +2051,17 @@ const filteredJobs = computed(() => {
 
         .desc {
           font-size: 1.2rem;
-
+          
           a {
+            color: var(--pastel-color-2);
+          }
+        }
+        
+        .tech {
+          margin: 2% 0;
+          font-size: 1.2rem;
+          
+          .tech-title {
             color: var(--pastel-color-2);
           }
         }
@@ -1281,19 +2079,21 @@ const filteredJobs = computed(() => {
         .live-code {
           justify-content: center;
           text-align: center;
-
+          
           button {
-            &:last-child {
-              margin-left: 10px;
-            }
-
             background: var(--purple-color);
             //background: var(--pastel-color);
 
             width: 45%;
             height: 30px;
 
+            border-radius: 10px;
+
             font-size: 1.2rem;
+
+           &:last-child {
+              margin-left: 10px;
+            }
 
             a {
               color: var(--text-color);

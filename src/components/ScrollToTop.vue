@@ -31,9 +31,8 @@ export default {
 </script>
 
 <template>
-  <button title="Scroll to Top" id="scroll-to-top" type="button" v-if="showScrollButton" @click="scrollToTop">
-    <i class="fas fa-arrow-up-long"></i>
-  </button>
+  <button title="Scroll to Top" id="scroll-to-top" type="button" v-if="showScrollButton" @click="scrollToTop"><i
+      class="fas fa-arrow-up-long"></i></button>
 </template>
 
 <style lang="scss">
@@ -52,13 +51,15 @@ export default {
   height: 65px;
   width: 65px;
 
-  top: 85%;
+  top: 80%;
+  //top: 75%;
   right: 30px;
 
   border-radius: 50%;
   outline: none;
 
   position: fixed;
+  z-index: 9999;
 
   cursor: pointer;
 

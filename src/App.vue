@@ -9,7 +9,7 @@ import ScrollToTop from './components/ScrollToTop.vue';
   <!--<Menu />-->
   <RouterView />
   <ScrollToTop />
-  <Footer />-->
+  <!--<Footer />-->
 </template>
 
 <style lang="scss">

@@ -335,11 +335,11 @@ const filteredJobs = computed(() => {
       <hr>
 
       <div id="projects-tab">
-        <button class="project-tab" :disabled="softwareengSection" @click="softwareengSection = true">Software Engineering</button>
-        <button class="project-tab" :disabled="fullstackSection" @click="fullstackSection = true">Full-Stack Development</button>
-        <button class="project-tab" :disabled="pythonSection" @click="pythonSection = true">Python Development</button>
-        <button class="project-tab" :disabled="frontendSection" @click="frontendSection = true">Frontend Development</button>
-        <button class="project-tab" :disabled="backendSection" @click="backendSection = true">Backend Development</button>
+        <button class="project-tab" :disabled="softwareengSection" @click="softwareengSection = true">Software Eng.</button>
+        <button class="project-tab" :disabled="fullstackSection" @click="fullstackSection = true">Full-Stack Dev.</button>
+        <button class="project-tab" :disabled="pythonSection" @click="pythonSection = true">Python Dev.</button>
+        <button class="project-tab" :disabled="frontendSection" @click="frontendSection = true">Frontend Dev.</button>
+        <button class="project-tab" :disabled="backendSection" @click="backendSection = true">Backend Dev.</button>
       </div>
     </section>
 
